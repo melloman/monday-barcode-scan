@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Auto-filter DTC custom orders on barcode scan
-// @version      2025-10-23
+// @version      1.0
 // @description  Detects barcode scanner input, fills in Monday board search field and expands the found item
 // @match        https://*.monday.com/*
 // @run-at       document-end
